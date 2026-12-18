@@ -1,0 +1,13 @@
+# Milvus 服务端 RERANK 函数使用的 DashScope API Key
+# 部署时替换为你自己的密钥（也可通过环境变量注入，勿将真实密钥提交到仓库）
+credential:
+  dashscope_apikey:
+    apikey: sk-your-dashscope-api-key
+
+function:
+  rerank:
+    model:
+      providers:
+        ali:
+          credential: dashscope_apikey
+          # url: https://dashscope.aliyuncs.com/api/v1/services/rerank/text-rerank/text-rerank
